@@ -6,7 +6,7 @@
 `v_size()`	|*Returns the number of vertices in this graph*
 `e_size()`	|*Returns the number of edges in this graph*
 `get_all_v()`	|*Return a dictionary of all the vertices in the graph*
-`all_in_edges_of_node()`	|*Return a dictionary of all the vertices connected to node_id from inside
+`all_in_edges_of_node()`	|*Return a dictionary of all the vertices connected to node_id from inside*
 `all_out_edges_of_node()`	|*Return a dictionary of all the vertices connected to node_id from outside*
 `get_mc()`	|*Returns the mode count of this graph*
 `add_edge()`	|*Adds an edge to the graph*
